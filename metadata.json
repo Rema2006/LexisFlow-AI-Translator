@@ -1,0 +1,6 @@
+{
+  "name": "LexisFlow AI Translator",
+  "description": "Full-content AI language translator supporting long-form text, slang, images (OCR), PDF, DOCX, and TXT documents.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
